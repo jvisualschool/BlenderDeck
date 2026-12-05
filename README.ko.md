@@ -8,7 +8,11 @@ Blender Deck은 Mac에서 Blender를 조작하는 16버튼 USB 터치 패드입�
 
 사진은 실제 사용 중인 보드입니다. 단독판에서는 오른쪽 위에 USB 연결 상태가 표시됩니다. 왼쪽 위 블렌더 로고를 누르면 첫 화면으로 돌아갑니다.
 
-**[YouTube에서 38초 데모 보기](https://youtu.be/ZAAMcYwI5RE)**. 덱의 버튼과 실제 Blender 화면을 나란히 보면서, 반투명 와이어를 켠 수잔의 앞뒤 전환, 궤도 회전, 카메라 뷰 진입을 확인할 수 있습니다. 배경음악은 *Four Corners*입니다.
+**[▶ YouTube에서 38초 데모 보기](https://youtu.be/ZAAMcYwI5RE)**
+
+[![YouTube에서 Blender Deck 데모 재생](https://i.ytimg.com/vi/ZAAMcYwI5RE/maxresdefault.jpg)](https://youtu.be/ZAAMcYwI5RE)
+
+덱의 버튼과 실제 Blender 화면을 나란히 보면서, 반투명 와이어를 켠 수잔의 앞뒤 전환, 궤도 회전, 카메라 뷰 진입을 확인할 수 있습니다. 배경음악은 *Four Corners*입니다.
 
 <details>
 <summary>단독판의 첫 화면과 버튼 배치 보기</summary>

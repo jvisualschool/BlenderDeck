@@ -8,7 +8,11 @@ Blender Deck is a 16-button USB touchscreen for navigating Blender on a Mac. Kee
 
 The photo shows the board in use. In the standalone edition, the upper-right corner shows USB status. Tap the Blender logo at the upper left to return to the title screen.
 
-**[Watch the 38-second demo on YouTube](https://youtu.be/ZAAMcYwI5RE)**. Watch the buttons alongside Suzanne in a live Blender viewport as she turns from front to back, orbits and enters camera view. Original music: *Four Corners*.
+**[▶ Watch the 38-second demo on YouTube](https://youtu.be/ZAAMcYwI5RE)**
+
+[![Play the Blender Deck demo on YouTube](https://i.ytimg.com/vi/ZAAMcYwI5RE/maxresdefault.jpg)](https://youtu.be/ZAAMcYwI5RE)
+
+Watch the buttons alongside Suzanne in a live Blender viewport as she turns from front to back, orbits and enters camera view. Original music: *Four Corners*.
 
 <details>
 <summary>View the standalone title screen and button layout</summary>
