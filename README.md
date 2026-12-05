@@ -10,9 +10,9 @@ The photo shows the board in use. In the standalone edition, the upper-right cor
 
 **[▶ Watch the 38-second demo on YouTube](https://youtu.be/ZAAMcYwI5RE)**
 
-[![Play the Blender Deck demo on YouTube](https://i.ytimg.com/vi/ZAAMcYwI5RE/maxresdefault.jpg)](https://youtu.be/ZAAMcYwI5RE)
+[![Play the Blender Deck demo on YouTube](docs/images/blender-deck-demo.jpg)](https://youtu.be/ZAAMcYwI5RE)
 
-Watch the buttons alongside Suzanne in a live Blender viewport as she turns from front to back, orbits and enters camera view. Original music: *Four Corners*.
+Watch the buttons alongside Suzanne in a live Blender viewport as she turns from front to back, orbits and enters camera view.
 
 <details>
 <summary>View the standalone title screen and button layout</summary>
