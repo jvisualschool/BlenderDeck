@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/
+blender_viewpad_usb/native_keys.dylib
+/work/
+/복구 백업/
